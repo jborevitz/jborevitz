@@ -60,8 +60,9 @@ least thirsty.
 
 ## The packages
 
-Six small single-purpose packages, all MIT-licensed, each README leading with what it
-found and linking its methods. They form a chain, and each link is usable alone.
+Six small single-purpose packages and the site study they are developed against, all
+MIT-licensed, each README leading with what it found and linking its methods. They form
+a chain, and each link is usable alone.
 
 | package | reads | gives you |
 |---|---|---|
@@ -71,6 +72,7 @@ found and linking its methods. They form a chain, and each link is usable alone.
 | **[pychannelform](https://github.com/jborevitz/pychannelform)** | that surface | where the water goes: catchments, channel networks, long profiles, and the soil column each cell drains into |
 | **[pylandstore](https://github.com/jborevitz/pylandstore)** | channels + demand | where to hold water and how to cut it in: pond and weir siting, contour selection, spillway placement, evaporative loss, pumping energy |
 | **[pylandgraze](https://github.com/jborevitz/pylandgraze)** | all of the above + a herd | terrain-driven grazing allocation: which ground, at which hour, in which season (concept stage) |
+| **[terrasim-avonside](https://github.com/jborevitz/terrasim-avonside)** | all of the above + measured rain | the worked example itself: twenty years of forcing, two soil-water models on one farm, and the figures that explain where they disagree |
 
 Light and wind are separate packages on purpose. Aspect-driven radiation is
 predictable geometry and matters at any site with relief; wind needs a terrain-to-
@@ -82,15 +84,13 @@ with the wind question.
 
 ## The site study
 
-A seventh repository is deliberately not a package.
-**[terrasim-avonside](https://github.com/jborevitz/terrasim-avonside)** is the worked
-example itself: two spatial models of soil water run on the same prepared farm, the
-forcing they need, and the figures that explain where they disagree. It holds twenty
-years of hourly BARRA-C2 rainfall, a Captains Flat radar extraction at six minutes,
-Bureau design rainfall, the surrounding gauges, a tree-cover mask, and a TOPMODEL step
-written in TerraSim2's `StepFunction` form with a tree water-table term. Its `data/`
-directories are **not** under the repo's MIT licence — they carry Bureau and TERN terms,
-and each directory README says which.
+The last row of that table is not a package, and that is deliberate.
+`terrasim-avonside` holds twenty years of hourly BARRA-C2 rainfall, a Captains Flat
+radar extraction at six minutes, Bureau design rainfall, the surrounding gauges, a
+tree-cover mask, and a TOPMODEL step written in TerraSim2's `StepFunction` form with a
+tree water-table term. None of that travels to another site, which is exactly why it
+does not live in a package. Its `data/` directories are **not** under the repo's MIT
+licence — they carry Bureau and TERN terms, and each directory README says which.
 
 **Where one repo stops and the next starts is a rule here, not a habit.** `pylandstore`
 owns the *geometry* of intervention — which contour, which spillway, how much cut and
