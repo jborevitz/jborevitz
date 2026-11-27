@@ -1,5 +1,5 @@
 # Precision Landscape Regeneration
-by Borevitz (ideas,team,papers) ClaudeScience-Opus5 (re-prose and python) Nov8, 2026
+by Borevitz (ideas,team,papers) ClaudeScience-Opus5 (re-prose and python) Nov 28, 2026
 
 Tools for reading a landscape at the resolution it actually varies at, and for
 deciding what to do about it.
@@ -46,7 +46,8 @@ carbon in soil.
 
 Everything here is developed against one 46.3 ha mountain property at
 **845 Avonside, Snowy Monaro, NSW** — 888 to 1197 m, mapped at **3 m** from
-airborne LiDAR. It is deliberately the hardest case: a block as tall as it is
+airborne LiDAR, and rebuilt at 1 m from the point cloud where earthworks have to be
+cut into it. It is deliberately the hardest case: a block as tall as it is
 wide, 309 m of relief, and rainfall of 537 mm/yr against a reference
 evapotranspiration of 1043 — a deficit near 506 mm every year.
 
@@ -67,8 +68,8 @@ found and linking its methods. They form a chain, and each link is usable alone.
 | **[pylidarterrain](https://github.com/jborevitz/pylidarterrain)** | classified airborne LiDAR | the ground surface a plant actually stands on: slope, aspect, horizon angles, sky view |
 | **[pyterrainsol](https://github.com/jborevitz/pyterrainsol)** | that surface + daily weather | light, PAR, daily light integral and evaporative demand, cell by cell, day by day |
 | **[pyterrainwind](https://github.com/jborevitz/pyterrainwind)** | that surface + reanalysis wind | wind exposure by two schemes, and the extra demand it carries |
-| **[pychannelform](https://github.com/jborevitz/pychannelform)** | that surface | where the water goes: catchments, channel networks, long profiles |
-| **[pylandstore](https://github.com/jborevitz/pylandstore)** | channels + demand | where to hold water, evaporative loss, weir siting, pumping energy |
+| **[pychannelform](https://github.com/jborevitz/pychannelform)** | that surface | where the water goes: catchments, channel networks, long profiles, and the soil column each cell drains into |
+| **[pylandstore](https://github.com/jborevitz/pylandstore)** | channels + demand | where to hold water and how to cut it in: pond and weir siting, contour selection, spillway placement, evaporative loss, pumping energy |
 | **[pylandgraze](https://github.com/jborevitz/pylandgraze)** | all of the above + a herd | terrain-driven grazing allocation: which ground, at which hour, in which season (concept stage) |
 
 Light and wind are separate packages on purpose. Aspect-driven radiation is
@@ -79,8 +80,49 @@ way — wind needs the light chain, the light chain never needs wind — so a
 collaborator modelling light installs `pyterrainsol` alone and never has to argue
 with the wind question.
 
-Still to come: change detection between LiDAR epochs, and a daily water balance
-aligned with collaborators' models rather than duplicating them.
+## The site study
+
+A seventh repository is deliberately not a package.
+**[terrasim-avonside](https://github.com/jborevitz/terrasim-avonside)** is the worked
+example itself: two spatial models of soil water run on the same prepared farm, the
+forcing they need, and the figures that explain where they disagree. It holds twenty
+years of hourly BARRA-C2 rainfall, a Captains Flat radar extraction at six minutes,
+Bureau design rainfall, the surrounding gauges, a tree-cover mask, and a TOPMODEL step
+written in TerraSim2's `StepFunction` form with a tree water-table term. Its `data/`
+directories are **not** under the repo's MIT licence — they carry Bureau and TERN terms,
+and each directory README says which.
+
+**Where one repo stops and the next starts is a rule here, not a habit.** `pylandstore`
+owns the *geometry* of intervention — which contour, which spillway, how much cut and
+fill — and stops at the edited DEM. Whether that earthwork changes the water and the
+soil is a model question and belongs with the model, in `terrasim-avonside`. The rule
+earns its keep: a wetness index is slope and upslope area and nothing else, so when
+runoff is intercepted on purpose the index reads the intervention as *drying* the ground
+below it. The geometry repo can show you the cut. It cannot tell you whether the cut
+works.
+
+## Where this is going
+
+**The event water balance.** The Avonside earthworks are now specified — four
+structures, nine contours, 32 spillway crossings, 5,792 m of swale inside the title,
+1,738 m³ of cut against 2,004 m³ of fill. Each metre of that line holds 300 L and
+empties into the profile in five to seven hours, against a storm that can deliver four
+times as much. So the works are infiltration devices rather than storages, and the
+question that decides whether they are worth building is what happens *during* a storm,
+at the hour and the five minutes, not in an annual average. That run is underway in
+`terrasim-avonside` against Bureau design rainfall.
+
+**Two pond settings, not one.** The outlet standpipe is a control variable, so summer
+high and winter low are two different surfaces with two different water tables. The
+winter-low case is a direct test of the mechanism behind the eucalypt dieback on this
+block.
+
+**Ground truth the drone cannot give.** The 2026 scan is reliable in plan and domes in
+elevation — the house pad reads as a 1.3 m cut where it should read 4 m. Ground control
+points on the next flight, or the pad goes in as designed geometry.
+
+**Change detection between LiDAR epochs**, packaged as `pydemchange`, and a canopy
+height model built as an editable management layer rather than a 2018 snapshot.
 
 ## Related work
 
