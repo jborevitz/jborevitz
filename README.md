@@ -170,7 +170,21 @@ go on a list, not into the run); and **the method follows the question** (a
 method is chosen because it tests a stated prediction, never because it makes
 the data look interesting). The shared picture of the program is then a single
 page of question, assumptions, predictions, what was tested and what is parked,
-and the record that trains us is the list of predictions that turned out wrong.
+and what trains us is comparing prediction with result while it is fresh, not
+keeping an archive of every miss.
+
+**On negative results.** We used to hold that every experiment should be
+published, described and analysed even when it gave no significant or validated
+result, because something is still learned from it; that is the reasoning PLoS
+ONE was started on. We have changed our minds. Agents may be able to read every
+experiment; people cannot keep up, and it is not clear that either should. Some
+experiments and datasets are simply better, and the work moves faster by
+building on those than by giving lagging and legacy dead ends equal attention.
+
+**On forgetting.** Forgetting is part of learning. A dead end is kept in brief
+and in general: what was tried, why it lost, and who still holds that view. That
+is enough to know where we came from and to recognise the mindset when we meet
+it again. The detail is let go.
 
 ---
 
