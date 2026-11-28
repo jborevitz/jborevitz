@@ -143,6 +143,35 @@ height model built as an editable management layer rather than a 2018 snapshot.
 Working notes, open questions and the hard-won traps are kept in
 [NOTES.md](NOTES.md), and updated as the work goes.
 
+## Learning with research agents
+
+We work with drone and satellite imagery, genomics and field data that are
+modern research quality but often sparse and noisy, and we now work alongside
+language-model agents. The agents are fast: they read widely, reach for
+simulation and advanced statistics, and solve the typical question before
+student and supervisor have agreed what is being asked or what is being assumed.
+Discovery speeds up, many loose ends get chased, and the student's own
+inference, the thing a PhD is meant to build, can be skipped. The question we
+are asking is how agents, reviewers and we ourselves can meet a student where
+they are, see the research program together, and get better at reasoning rather
+than only at producing analysis.
+
+The working answer is that an agent does not come to know a student between
+sessions; it carries forward only what is written down, in the opening
+instruction of a session and in pages like this one, and its default reading of
+"help" is "produce the result". So we say otherwise, in a few words, at the
+start: **question first** (restate the question in one sentence and wait for
+agreement before any analysis); **assumptions on the table** (list them, marking
+which are measured here and which are borrowed); **predict before we look** (the
+student writes down the expected result and what would change their mind, then
+we compare); **one step, then stop** (the smallest analysis that can tell two
+explanations apart, shown before the next is run); **park the rest** (loose ends
+go on a list, not into the run); and **the method follows the question** (a
+method is chosen because it tests a stated prediction, never because it makes
+the data look interesting). The shared picture of the program is then a single
+page of question, assumptions, predictions, what was tested and what is parked,
+and the record that trains us is the list of predictions that turned out wrong.
+
 ---
 
 - 👋 Hi, I'm @jborevitz
