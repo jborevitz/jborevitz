@@ -15,7 +15,7 @@ Plant biology spans two nested jumps of roughly a million length units each, or
 a trillion in area. A tree holds on the order of **a trillion plant cells**. The
 Earth's ice-free surface holds on the order of **a trillion "planet cells"** —
 10 m satellite pixels, each one a patch of crop, grass, shrub or tree responding
-to its own light, water, nutrients, genetics and management.
+to its own light, water, nutrients, genetics and management. Borevitz et al, 2027
 
 The analogy is not decorative. A plant cell type is defined from the bottom up
 by its transcriptomic signature; a planet cell type can be defined from the
