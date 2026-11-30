@@ -70,7 +70,8 @@ a chain, and each link is usable alone.
 | **[pyterrainsol](https://github.com/jborevitz/pyterrainsol)** | that surface + daily weather | light, PAR, daily light integral and evaporative demand, cell by cell, day by day |
 | **[pyterrainwind](https://github.com/jborevitz/pyterrainwind)** | that surface + reanalysis wind | wind exposure by two schemes, and the extra demand it carries |
 | **[pychannelform](https://github.com/jborevitz/pychannelform)** | that surface | where the water goes: catchments, channel networks, long profiles, and the soil column each cell drains into |
-| **[pylandstore](https://github.com/jborevitz/pylandstore)** | channels + demand | where to hold water and how to cut it in: pond and weir siting, contour selection, spillway placement, evaporative loss, pumping energy |
+| **[pysoilwater](https://github.com/jborevitz/pysoilwater)** | soil survey + terrain + cover | what the ground underneath can take: three-band retention, soil thickness and infiltration mosaics, an organic-carbon adjustment, and repellency as a state that depends on how wet the soil already was |
+| **[pylandstore](https://github.com/jborevitz/pylandstore)** | channels + demand | the earthworks themselves: contour and pond and weir siting, swale sections, spillway placement, walking trails, cut and fill, evaporative loss, pumping energy |
 | **[pylandgraze](https://github.com/jborevitz/pylandgraze)** | all of the above + a herd | terrain-driven grazing allocation: which ground, at which hour, in which season (concept stage) |
 | **[terrasim-avonside](https://github.com/jborevitz/terrasim-avonside)** | all of the above + measured rain | the worked example itself: twenty years of forcing, two soil-water models on one farm, and the figures that explain where they disagree |
 
@@ -92,25 +93,45 @@ tree water-table term. None of that travels to another site, which is exactly wh
 does not live in a package. Its `data/` directories are **not** under the repo's MIT
 licence — they carry Bureau and TERN terms, and each directory README says which.
 
-**Where one repo stops and the next starts is a rule here, not a habit.** `pylandstore`
-owns the *geometry* of intervention — which contour, which spillway, how much cut and
-fill — and stops at the edited DEM. Whether that earthwork changes the water and the
-soil is a model question and belongs with the model, in `terrasim-avonside`. The rule
-earns its keep: a wetness index is slope and upslope area and nothing else, so when
-runoff is intercepted on purpose the index reads the intervention as *drying* the ground
-below it. The geometry repo can show you the cut. It cannot tell you whether the cut
-works.
+**Where one repo stops and the next starts is a rule here, not a habit.** The water
+work and the earthmoving are now separate. `pylandstore` owns the *geometry* of
+intervention — which contour, which spillway, which trail, how much cut and fill — and
+stops at a specified earthwork. `pychannelform` routes water across the surface;
+`pysoilwater` says what the soil underneath will accept and hold. Whether a given
+earthwork changes the water is the question those two answer together, and the site-
+specific answer belongs with the model, in `terrasim-avonside`.
+
+The rule earns its keep twice over. A wetness index is slope and upslope area and
+nothing else, so when runoff is intercepted on purpose the index reads the intervention
+as *drying* the ground below it: the geometry repo can show you the cut, but it cannot
+tell you whether the cut works. And the surface and the soil cannot be modelled apart.
+What a contour line produces is not downslope discharge but infiltration, so a routing
+run that passes every drop through the works and out the bottom answers a question
+nobody asked. The coupling — surface flow into soil water, soil water filling up and
+refusing more — is the point, and it is why `pysoilwater` exists as its own package
+rather than as a column buried inside the router.
 
 ## Where this is going
 
-**The event water balance.** The Avonside earthworks are now specified — four
-structures, nine contours, 32 spillway crossings, 5,792 m of swale inside the title,
-1,738 m³ of cut against 2,004 m³ of fill. Each metre of that line holds 300 L and
-empties into the profile in five to seven hours, against a storm that can deliver four
-times as much. So the works are infiltration devices rather than storages, and the
-question that decides whether they are worth building is what happens *during* a storm,
-at the hour and the five minutes, not in an annual average. That run is underway in
-`terrasim-avonside` against Bureau design rainfall.
+**The event water balance.** The Avonside earthworks are now specified as a vector
+design rather than as DEM edits — four structures, nine contours and a proposed tenth
+at 1026 m, 5,791 m of swale inside the title. The section settled at a 0.3 m base and
+a 0.3 m bank top, which is symmetric, so cut balances fill exactly at every ground
+slope: 498 m³ against 502 m³, never wider than 1.3 m, holding 764 m³ at 132 L per
+metre. The works are infiltration devices rather than storages, so the question that
+decides whether they are worth building is what happens *during* a storm, at the hour
+and the five minutes, not in an annual average.
+
+**Coupling the surface to the soil.** That event run cannot be done on the surface
+alone, and the reason is quantitative. Corrected for all three retention bands, the
+top 0.15 m of the Avonside title has about 60 mm of room from the wilting point and
+40 mm from field capacity — so a 10 mm summer burst saturates none of it. The runoff
+observed in the field after exactly that storm was therefore rate-limited, not
+storage-limited: sealed bare ground and repellent litter, not full soil. A model that
+cannot represent that distinction will attribute runoff to the wrong cause and site
+the earthworks accordingly. `pysoilwater` carries the three bands, the carbon
+adjustment and the repellency state; the next step is running it against
+`pychannelform` as a coupled event.
 
 **Two pond settings, not one.** The outlet standpipe is a control variable, so summer
 high and winter low are two different surfaces with two different water tables. The
