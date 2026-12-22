@@ -9,13 +9,20 @@ are the farm-scale end of a larger idea: that the same light-driven programs
 studied in a 3 cm Arabidopsis rosette operate, through conserved pathways, all
 the way up to the land surface we can see from orbit.
 
+🎙️ **Podcast: [Ground Truth](https://github.com/jborevitz/regenpodcast)**, a research
+briefing on regenerative agriculture in south-eastern Australia, anchored on the
+Monaro and Southern Tablelands. Episodes, scripts and sources are in the repo. To
+subscribe, follow this [RSS feed](https://raw.githubusercontent.com/jborevitz/regenpodcast/main/feed.xml)
+by URL in your podcast app.
+
 ## The idea, briefly
 
 Plant biology spans two nested jumps of roughly a million length units each, or
 a trillion in area. A tree holds on the order of **a trillion plant cells**. The
 Earth's ice-free surface holds on the order of **a trillion "planet cells"** —
 10 m satellite pixels, each one a patch of crop, grass, shrub or tree responding
-to its own light, water, nutrients, genetics and management. Borevitz et al, 2027
+to its own light, water, nutrients, genetics and management.
+([Borevitz et al., accepted, read the PDF](papers/Borevitz-Scaling-Plant-Photomorphogenesis-to-the-Globe.pdf))
 
 The analogy is not decorative. A plant cell type is defined from the bottom up
 by its transcriptomic signature; a planet cell type can be defined from the
@@ -36,11 +43,16 @@ between a paddock that should stay in production and a gully that should be
 trees — and can support honest counterfactuals, additionality tests and
 origin-based trade measures.
 
-This framing is set out in **"Scaling Plant Photomorphogenesis to the Globe"**
+This framing is set out in **["Scaling Plant Photomorphogenesis to the Globe"](papers/Borevitz-Scaling-Plant-Photomorphogenesis-to-the-Globe.pdf)**
 (Borevitz, Brown, Aisbett, Bradley and Burley), written in honour of the late
 Joanne Chory, whose Harnessing Plants Initiative pursued exactly this scaling —
 from an Arabidopsis light-response mutant to deeper, tougher roots holding
-carbon in soil.
+carbon in soil. The paper is accepted for the *Philosophical Transactions of the Royal
+Society B* theme issue "Photomorphogenesis: A Tribute to Joanne Chory", due out in 2027;
+the PDF here is the authors' own version, shared ahead of publication, and is not
+covered by this repository's licence. For her story, watch
+[*Plant Life*](https://www.latimes.com/000001a1-c288-d158-a7bf-d3bbd41c0000-123), a short
+documentary about Chory from L.A. Times Short Docs.
 
 ## The worked example
 
