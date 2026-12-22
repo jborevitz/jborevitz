@@ -21,7 +21,8 @@ Plant biology spans two nested jumps of roughly a million length units each, or
 a trillion in area. A tree holds on the order of **a trillion plant cells**. The
 Earth's ice-free surface holds on the order of **a trillion "planet cells"** —
 10 m satellite pixels, each one a patch of crop, grass, shrub or tree responding
-to its own light, water, nutrients, genetics and management. Borevitz et al, 2027
+to its own light, water, nutrients, genetics and management.
+([Borevitz et al., accepted, read the PDF](papers/Borevitz-Scaling-Plant-Photomorphogenesis-to-the-Globe.pdf))
 
 The analogy is not decorative. A plant cell type is defined from the bottom up
 by its transcriptomic signature; a planet cell type can be defined from the
@@ -42,11 +43,13 @@ between a paddock that should stay in production and a gully that should be
 trees — and can support honest counterfactuals, additionality tests and
 origin-based trade measures.
 
-This framing is set out in **"Scaling Plant Photomorphogenesis to the Globe"**
+This framing is set out in **["Scaling Plant Photomorphogenesis to the Globe"](papers/Borevitz-Scaling-Plant-Photomorphogenesis-to-the-Globe.pdf)**
 (Borevitz, Brown, Aisbett, Bradley and Burley), written in honour of the late
 Joanne Chory, whose Harnessing Plants Initiative pursued exactly this scaling —
 from an Arabidopsis light-response mutant to deeper, tougher roots holding
-carbon in soil.
+carbon in soil. It has been accepted for publication by a Royal Society journal and is due
+out in 2027; the PDF here is the authors' own version, shared ahead of publication, and
+is not covered by this repository's licence.
 
 ## The worked example
 
