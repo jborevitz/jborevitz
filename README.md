@@ -9,6 +9,12 @@ are the farm-scale end of a larger idea: that the same light-driven programs
 studied in a 3 cm Arabidopsis rosette operate, through conserved pathways, all
 the way up to the land surface we can see from orbit.
 
+🎙️ **Podcast: [Ground Truth](https://github.com/jborevitz/regenpodcast)**, a research
+briefing on regenerative agriculture in south-eastern Australia, anchored on the
+Monaro and Southern Tablelands. Episodes, scripts and sources are in the repo. To
+subscribe, follow this [RSS feed](https://raw.githubusercontent.com/jborevitz/regenpodcast/main/feed.xml)
+by URL in your podcast app.
+
 ## The idea, briefly
 
 Plant biology spans two nested jumps of roughly a million length units each, or
