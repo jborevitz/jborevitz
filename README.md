@@ -47,9 +47,12 @@ This framing is set out in **["Scaling Plant Photomorphogenesis to the Globe"](p
 (Borevitz, Brown, Aisbett, Bradley and Burley), written in honour of the late
 Joanne Chory, whose Harnessing Plants Initiative pursued exactly this scaling —
 from an Arabidopsis light-response mutant to deeper, tougher roots holding
-carbon in soil. It has been accepted for publication by a Royal Society journal and is due
-out in 2027; the PDF here is the authors' own version, shared ahead of publication, and
-is not covered by this repository's licence.
+carbon in soil. The paper is accepted for the *Philosophical Transactions of the Royal
+Society B* theme issue "Photomorphogenesis: A Tribute to Joanne Chory", due out in 2027;
+the PDF here is the authors' own version, shared ahead of publication, and is not
+covered by this repository's licence. For her story, watch
+[*Plant Life*](https://www.latimes.com/000001a1-c288-d158-a7bf-d3bbd41c0000-123), a short
+documentary about Chory from L.A. Times Short Docs.
 
 ## The worked example
 
