@@ -2,6 +2,8 @@
 
 **In one line:** a steep mountain property where the landscape tools are built and tested, chosen because it is the hard case.
 
+**[Explore the property in 3D](https://jborevitz.github.io/pylidarterrain/avonside-3d/)**: an interactive view of the terrain, trees by forest type, creeks, trails and pond sites.
+
 | | |
 |---|---|
 | Region | Snowy Monaro, NSW |
