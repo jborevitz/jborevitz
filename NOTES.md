@@ -23,6 +23,31 @@ changes the water belongs with the model. `terrasim-avonside` still has no
 
 ---
 
+## Handoff, 24 December 2026: front doors and housekeeping
+
+**Done**
+- `CLAUDE.md` merged into 13 active repos: push often, warn at 50, 75 and 90%, hand off through `STATUS.md`.
+- This README is now the front door to all of Justin's projects, with one page per field site in [sites](sites/README.md).
+- The One Health genomics idea is drafted in [ideas](ideas/onehealth-ecogenomics.md).
+
+**Decisions**
+- Two front doors: this one for Justin's own projects, and one for the whole lab.
+- The lab's internal registry stays private. A public lab page uses public papers, data and code only.
+- A site page goes public only once the landholder agrees.
+
+**Next**
+- EucBeetle: rename `claude/project-thread-fqpipj` to `main`, delete `add-mit-licence`, then check the website publishes from `main` and `/docs`.
+- Create the `onehealth-ecogenomics` repo and move the draft there. Link the genomics class.
+- Run `archive-old-lab-repos.sh` (Justin has the file) after checking which old lab repos are still in use.
+- Lab front door: Justin has the draft. Leads check their rows, then decide where it lives.
+- `pysoilwater` is missing from the repo list below.
+
+**Open questions**
+- Which field sites should have pages, and who agrees for each one?
+- Where does the genomics class live?
+
+---
+
 ## Next up
 
 **The event water balance for the earthworks.** The design is settled — four
