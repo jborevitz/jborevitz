@@ -27,6 +27,7 @@
 | Wind exposure | [pyterrainwind](https://github.com/jborevitz/pyterrainwind) |
 | Catchments and channels | [pychannelform](https://github.com/jborevitz/pychannelform) |
 | Twenty years of weather, radar rain, tree cover | [terrasim-avonside](https://github.com/jborevitz/terrasim-avonside) |
+| Building design file (DWG) | [pylidarterrain, data/house_model](https://github.com/jborevitz/pylidarterrain/tree/main/data/house_model) |
 
 Weather and soil data carry their providers' terms, not this repo's licence. Each data folder says which.
 
