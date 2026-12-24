@@ -1,3 +1,24 @@
+# Justin Borevitz: project front door
+
+Genes to landscapes: how plants, insects, microbes, soil and water work together, and how people can manage them better. I run a lab at the Australian National University and work a mountain property on the Monaro. This page is the way in to my own projects. The lab's shared projects are listed under [the lab](#the-lab).
+
+| I want to see | Go to | What it is |
+|---|---|---|
+| **Biodiversity and genomics** | [EucBeetle](https://jborevitz.github.io/EucBeetle/) ([repo](https://github.com/jborevitz/EucBeetle)) | Photo key to 74 eucalyptus leaf beetles, a 48-gene primer design, and why old and young species matter |
+| **Landscape tools** | [Precision Landscape Regeneration](#precision-landscape-regeneration) | Python packages for terrain, light, wind, water, soil, earthworks and grazing |
+| **Trees and crops in a model** | [DAESimTreeCell](https://github.com/jborevitz/DAESimTreeCell) | A perennial woody plant type for DAESIM2-Plant |
+| **Farm energy and field gear** | [Solar bike camp](https://github.com/jborevitz/solarbike) | Solar trailers and a light field phenotyping rig, at concept stage |
+| **Listen** | [Ground Truth podcast](https://github.com/jborevitz/regenpodcast) | Research briefings on regenerative agriculture in south-eastern Australia |
+| **Field sites** | [Sites](sites/README.md) | One page for each place we work |
+| **Next idea** | [One Health ecosystem genomics](ideas/onehealth-ecogenomics.md) | Plants, insects and microbes from one DNA sample. Draft, will move to its own repo |
+| **What is happening now** | [Notes and to-do](NOTES.md) | Working notes, open questions and next steps |
+
+## The lab
+
+The [Borevitz Lab](https://borevitzlab.anu.edu.au) works on eucalypt and crop genomics, soil microbes, remote sensing and landscape modelling. Shared lab code is at [github.com/borevitzlab](https://github.com/borevitzlab), and lab members' tools are linked under [related work](#related-work).
+
+---
+
 # Precision Landscape Regeneration
 by Borevitz (ideas,team,papers) ClaudeScience-Opus5 (re-prose and python) Nov 28, 2026
 
